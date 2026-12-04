@@ -12,4 +12,6 @@ This repository holds only the downloads. The app is closed source; no source co
 
 Includes material from the System Reference Document 5.1 by Wizards of the Coast LLC, CC-BY-4.0. NoobsOfTheDice is unofficial fan content, not affiliated with or endorsed by Wizards of the Coast. Third-party licenses: THIRD-PARTY-NOTICES.txt in the install folder.
 
+Made by Alex Rocklide · built with the help of Claude (Anthropic)
+
 More: (itch.io page: coming soon)
