@@ -14,4 +14,4 @@ Includes material from the System Reference Document 5.1 by Wizards of the Coast
 
 Made by Alex Rocklide · built with the help of Claude (Anthropic)
 
-More: (itch.io page: coming soon)
+Also available on itch.io: https://noobsofthedice.itch.io/noobsofthedice
